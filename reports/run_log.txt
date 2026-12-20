@@ -1,3 +1,3 @@
-task=scan  started=2026-12-20 10:43:52 UTC
-  ERROR Could not read market list: GET failed: https://gamma-api.polymarket.com/events?active=true&closed=false&order=volume24hr&ascending=false&limit=100&end_date_min=2026-12-20T10%3A43%3A52.930029Z&end_date_max=2027-01-19T10%3A43%3A52.930029Z&tag_slug=sports&offset=0 (HTTP Error 406: Not Acceptable)
+task=scan  started=2026-12-20 16:03:36 UTC
+  ERROR Could not read market list: GET failed: https://gamma-api.polymarket.com/events?active=true&closed=false&order=volume24hr&ascending=false&limit=100&end_date_min=2026-12-20T16%3A03%3A36.117715Z&end_date_max=2027-01-19T16%3A03%3A36.117715Z&tag_slug=sports&offset=0 (HTTP Error 406: Not Acceptable)
 mode=scan_only events=0 outcomes=0 signals=0 opened=0 closed=0 equity=1000.00
