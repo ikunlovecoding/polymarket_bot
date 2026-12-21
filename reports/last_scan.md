@@ -1,10 +1,10 @@
-# Last scan: 2026-12-20 23:23 UTC
+# Last scan: 2026-12-21 05:19 UTC
 - Mode: **scan_only**
 - Events read: 0 · outcomes checked: 0
 - Signals: 0 · paper trades opened: 0 · closed: 0
 
 ## Errors
-- Could not read market list: GET failed: https://gamma-api.polymarket.com/events?active=true&closed=false&order=volume24hr&ascending=false&limit=100&end_date_min=2026-12-20T23%3A23%3A35.959469Z&end_date_max=2027-01-19T23%3A23%3A35.959469Z&tag_slug=sports&offset=0 (HTTP Error 406: Not Acceptable)
+- Could not read market list: GET failed: https://gamma-api.polymarket.com/events?active=true&closed=false&order=volume24hr&ascending=false&limit=100&end_date_min=2026-12-21T05%3A19%3A45.307102Z&end_date_max=2027-01-20T05%3A19%3A45.307102Z&tag_slug=sports&offset=0 (HTTP Error 406: Not Acceptable)
 
 ## Signals
 No market met every rule.
