@@ -1,5 +1,5 @@
 # Morning brief: 2026-12-29
-_Generated 2026-12-29 08:10 UTC · mode **scan_only** · paper money only_
+_Generated 2026-12-29 17:07 UTC · mode **scan_only** · paper money only_
 
 ## Account
 - Equity **$1,000.00** (+0.00 since start)
@@ -18,7 +18,7 @@ _Generated 2026-12-29 08:10 UTC · mode **scan_only** · paper money only_
 - None
 
 ## Problems
-- Could not read market list: GET failed: https://gamma-api.polymarket.com/events?active=true&closed=false&order=volume24hr&ascending=false&limit=100&end_date_min=2026-12-29T08%3A10%3A08.537064Z&end_date_max=2027-01-28T08%3A10%3A08.537064Z&tag_slug=sports&offset=0 (HTTP Error 406: Not Acceptable)
+- Could not read market list: GET failed: https://gamma-api.polymarket.com/events?active=true&closed=false&order=volume24hr&ascending=false&limit=100&end_date_min=2026-12-29T17%3A07%3A45.633585Z&end_date_max=2027-01-28T17%3A07%3A45.633585Z&tag_slug=sports&offset=0 (HTTP Error 406: Not Acceptable)
 
 ## Waiting for your approval
 - Nothing. Paper trades need no approval, and this bot cannot place real trades.
